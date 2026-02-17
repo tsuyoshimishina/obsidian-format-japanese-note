@@ -113,4 +113,4 @@ Clean up old backups manually as needed.
 
 ## License
 
-TBD
+[MIT](LICENSE)
